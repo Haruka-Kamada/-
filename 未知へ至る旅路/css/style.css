@@ -1,0 +1,82 @@
+.atama {
+    position: relative;
+    width: 1366px;
+    height: 768px;
+    background-image: url(../img/mein.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mozi{
+    margin: auto;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 40px;
+    width: 1366px;
+    opacity: 0; /* 初期状態では透明 */
+    animation: fadeIn 7s ease-in-out forwards; /* フェードインアニメーション */
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+.ue{
+    position: absolute;
+
+
+    animation: slideLeftOut 5s ease-out forwards; /* 左にスライドして消えるアニメーション */
+}
+
+/* 左にスライドして消えるアニメーション */
+@keyframes slideLeftOut {
+    0% {
+        transform: translateX(0); /* 初期位置 */
+        opacity: 1; /* 初期の透明度 */
+    }
+    100% {
+        transform: translateX(-100%); /* 左にスライド */
+        opacity: 0; /* 完全に透明 */
+    }
+}
+.sita{
+
+    animation: slideRightOut 6s ease-out forwards; /* 右にスライドして消えるアニメーション */
+}
+
+/* 右にスライドして消えるアニメーション */
+@keyframes slideRightOut {
+    0% {
+        transform: translateX(0); /* 初期位置 */
+        opacity: 1; /* 初期の透明度 */
+    }
+    100% {
+        transform: translateX(100%); /* 右にスライド */
+        opacity: 0; /* 完全に透明 */
+    }
+}
+.hon{
+    position: absolute;
+    bottom: 10px;
+    left: 2px;
+    opacity: 0; /* 初期状態では透明 */
+    animation: fadeIn 2s ease-in-out forwards; /* フェードインアニメーション */
+    animation-delay: 2s; /* bun1のアニメーションが終わるまで待つ */
+
+}
+
+.hon a {
+    display: inline-block; /* リンクをインラインブロックにして、幅・高さを調整できるように */
+}
+
+/* ボタン画像にホバー効果 */
+.hon img {
+    transition: transform 0.3s ease-in-out;  /* よりスムーズに縮小 */
+}
+
+.hon:hover img {
+    transform: scale(1.03); /* ホバー時にボタン内の画像が縮小 */
+}

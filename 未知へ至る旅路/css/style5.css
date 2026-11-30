@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Old+Mincho&display=swap');
+
+.atama {
+    position: relative;
+    width: 1366px;
+    height: 768px;
+    background-image: url(../img/yama.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.kubi{
+    position: absolute;
+    top: 10;
+    left: -5px;
+}
+
+body {
+    font-family: "Zen Old Mincho", serif;
+}
+.b {
+    margin: auto;
+    position: absolute;
+    right: 120px;
+    bottom:  60px;
+    
+    transition: transform 0.3s ease-in-out; 
+}
+
+.b:hover {
+    transform: scale(1.1);
+}
+
+.bun {
+    position: relative;
+    top: 73px;
+    right: -440px;
+   
+}
+
+.daimei {
+    font-size: 55px;
+    color: rgb(43, 55, 47);
+    text-align: center;
+    margin-bottom: 20px; 
+    opacity: 0; 
+    animation: fadeIn 4s ease-out forwards;  
+    
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1; 
+    }
+}
+
+.bun2 {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);  
+    font-size: 20px;
+    color: rgb(43, 55, 47);
+    margin: 0;  
+    opacity: 0; 
+    transform: translateY(-20px); 
+    transition: opacity 1s ease, transform 1s ease; 
+}
+.bun2:nth-child(2) { top: 120px; }
+.bun2:nth-child(3) { top: 160px; }
+.bun2:nth-child(4) { top: 200px; }
+.bun2:nth-child(5) { top: 240px; }
+.bun2:nth-child(6) { top: 280px; }
+.bun2:nth-child(7) { top: 350px; }
+
+
+.ooki{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.ho1{
+    position: absolute;
+    top: 150px;
+    left: 360px;
+    
+}
+
+.ho2{
+    position: absolute;
+    top: 200px;
+    left: 345px;
+    opacity: 0; 
+    animation: blink 0.5s infinite; 
+}
+
+.ho4{
+    position: absolute;
+    top: 60px;
+    left: 30px;
+    opacity: 0; 
+    animation: blink 4s infinite; 
+}
+@keyframes blink {
+    0% {
+        opacity: 0; 
+    }
+ 
+   
+    50% {
+        opacity: 1; 
+    }
+   
+    100% {
+        opacity: 0; 
+    }
+ }
+ 
+ 

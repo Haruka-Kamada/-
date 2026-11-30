@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Zen+Old+Mincho&display=swap');
+.atama {
+    position: relative;
+    width: 1366px;
+    height: 768px;
+    background-image: url(../img/syuki.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+body {
+    position: relative;
+}
+
+.kannsokusya {}
+
+.aa {
+    font-size: 55px;
+    position: absolute;
+    top: 35px;
+    left: 50px;
+    font-family: "Zen Old Mincho", serif;
+}
+
+.bb {
+    font-size: 55px;
+    position: absolute;
+    top: 35px;
+    left: 250px;
+    font-family: "Heebo", sans-serif;
+}
+
+.bun1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 150px;
+    left: 95px;
+    opacity: 0; 
+    animation: slideUp 2.5s forwards; 
+}
+
+@keyframes slideUp {
+    0% {
+        opacity: 0; 
+        transform: translateY(50px); 
+    }
+    100% {
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.cc {
+    font-size: 28px;
+    font-family: "Zen Old Mincho", serif;
+}
+
+.bun2 {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px; 
+    position: absolute; 
+    top: 550px;
+    left: 95px;
+    opacity: 0; 
+    animation: slideUp 2.5s forwards; 
+    animation-delay: 4s; 
+}
+
+.dd {
+    font-size: 40px;
+    font-family: "Zen Old Mincho", serif;
+}
+
+.ee {
+    font-size: 33px;
+    font-family: "Zen Old Mincho", serif;
+}
+
+/* ボタン部分のアニメーション */
+.b {
+    position: absolute;
+    right: 0;
+    bottom: 0;  
+    opacity: 0;  
+    animation: slideUp 2.5s forwards; 
+    animation-delay: 5.5s; /* bun1のアニメーションが終わるまで待つ */
+}
+
+/* ボタン内のリンク */
+#btn a {
+    display: inline-block; /* リンクをインラインブロックにして、幅・高さを調整できるように */
+}
+
+/* ボタン画像にホバー効果 */
+#btn img {
+    transition: transform 0.3s ease-in-out;  /* よりスムーズに縮小 */
+}
+
+#btn:hover img {
+    transform: scale(1.03); /* ホバー時にボタン内の画像が縮小 */
+}
